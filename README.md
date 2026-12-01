@@ -10,3 +10,7 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 - Netlify: hubungkan repo `alam0xs/alam0xs` di Netlify. `netlify.toml` sudah disertakan, publish = root, tanpa build.
 - GitHub Pages: Settings > Pages > Deploy from branch > main. URL: https://alam0xs.github.io/alam0xs/
+
+## v3 — Domino sound
+- Tambah Domino Wood Falling (0,5 detik, MP3 8,7 KB, upload Alam 1 Des 2026).
+- File MP3 di-embed base64 di script.js supaya bisa Play + Download langsung dari website (GitHub connector menolak file biner).
