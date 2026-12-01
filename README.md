@@ -17,3 +17,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v4 — Lego Die
 - Tambah Lego Die (1,09 detik, MP3 19 KB, upload Alam 1 Des 2026). Aslinya 1,65 detik, dipotong 0,56 detik hening di akhir.
+
+## v5 — Bazooka
+- Tambah Bazooka (1,67 detik, MP3 28 KB, upload Alam 2 Des 2026). Tidak dipotong — tidak ada bagian hening.
