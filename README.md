@@ -32,3 +32,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 ## v8 — 20 sound effect baru (2 Des 2026)
 - Acumalaka 2,59 dtk, Ack 5,02 dtk, Discord Notification 0,48 dtk, Bonk 0,43 dtk, Heavenly Music 10,94 dtk, Metal Pipe Falling 3,17 dtk, Mac Quack 0,32 dtk, Magic Fairy 1,63 dtk, Correct Answer Tone 0,65 dtk (WAV→MP3), Metal Pipe Clang 2,79 dtk, Maro Jump 0,86 dtk, MLG Airhorn 2,97 dtk, Money Sound 3,06 dtk, Punch 0,37 dtk, Slap 0,57 dtk, Sus Sounds 4,49 dtk, Ta-Da 1,21 dtk, Taco Bell Bong 1,91 dtk, Undertaker's Bell 3,69 dtk, Vine Boom 1,25 dtk.
 - Vine Boom dikirim 2x dengan isi identik (md5 sama) — masuk 1x. Total sound effect sekarang 33.
+
+## v9 — Kodok Acumalaka
+- Tambah Kodok Acumalaka (2,82 detik, MP3 46 KB, upload Alam 2 Des 2026). Tidak dipotong — tidak ada bagian hening. Total sound effect sekarang 34.
