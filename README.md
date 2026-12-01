@@ -28,3 +28,7 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 ## v7 — 7 sound effect baru (2 Des 2026)
 - Camera Flash 0,83 dtk (14 KB, dipotong dari 2,09 dtk), Blade Slide 2,13 dtk (35 KB), Fast Ticking Clock 3,07 dtk (50 KB), Mouse Click 0,20 dtk (4 KB, dipotong dari 3,62 dtk + dikeraskan 2,5x), Notification 0,98 dtk (17 KB), Paper 0,93 dtk (16 KB), Glitch 1,87 dtk (31 KB).
 - Total sound effect di website sekarang 13 (1 Muse + 12 Alam). Slot kosong habis.
+
+## v8 — 20 sound effect baru (2 Des 2026)
+- Acumalaka 2,59 dtk, Ack 5,02 dtk, Discord Notification 0,48 dtk, Bonk 0,43 dtk, Heavenly Music 10,94 dtk, Metal Pipe Falling 3,17 dtk, Mac Quack 0,32 dtk, Magic Fairy 1,63 dtk, Correct Answer Tone 0,65 dtk (WAV→MP3), Metal Pipe Clang 2,79 dtk, Maro Jump 0,86 dtk, MLG Airhorn 2,97 dtk, Money Sound 3,06 dtk, Punch 0,37 dtk, Slap 0,57 dtk, Sus Sounds 4,49 dtk, Ta-Da 1,21 dtk, Taco Bell Bong 1,91 dtk, Undertaker's Bell 3,69 dtk, Vine Boom 1,25 dtk.
+- Vine Boom dikirim 2x dengan isi identik (md5 sama) — masuk 1x. Total sound effect sekarang 33.
