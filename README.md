@@ -14,3 +14,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 ## v3 — Domino sound
 - Tambah Domino Wood Falling (0,5 detik, MP3 8,7 KB, upload Alam 1 Des 2026).
 - File MP3 di-embed base64 di script.js supaya bisa Play + Download langsung dari website (GitHub connector menolak file biner).
+
+## v4 — Lego Die
+- Tambah Lego Die (1,09 detik, MP3 19 KB, upload Alam 1 Des 2026). Aslinya 1,65 detik, dipotong 0,56 detik hening di akhir.
