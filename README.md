@@ -24,3 +24,7 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 ## v6 — Coin Mario Bros
 - Tambah Coin Mario Bros (0,88 detik, MP3 15 KB, upload Alam 2 Des 2026). Aslinya 2,48 detik, dipotong 1,02 detik hening awal + 0,58 detik hening akhir.
 - Catatan: suara koin Mario adalah milik Nintendo — beda dengan Domino/Lego/Bazooka yang generik.
+
+## v7 — 7 sound effect baru (2 Des 2026)
+- Camera Flash 0,83 dtk (14 KB, dipotong dari 2,09 dtk), Blade Slide 2,13 dtk (35 KB), Fast Ticking Clock 3,07 dtk (50 KB), Mouse Click 0,20 dtk (4 KB, dipotong dari 3,62 dtk + dikeraskan 2,5x), Notification 0,98 dtk (17 KB), Paper 0,93 dtk (16 KB), Glitch 1,87 dtk (31 KB).
+- Total sound effect di website sekarang 13 (1 Muse + 12 Alam). Slot kosong habis.
