@@ -35,3 +35,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v9 — Kodok Acumalaka
 - Tambah Kodok Acumalaka (2,82 detik, MP3 46 KB, upload Alam 2 Des 2026). Tidak dipotong — tidak ada bagian hening. Total sound effect sekarang 34.
+
+## v10 — Kodok Acumalaka 2x & 3x
+- Tambah Kodok Acumalaka 2x (1,43 detik, MP3 24 KB) dan 3x (0,95 detik, MP3 16 KB) — dibuat pakai ffmpeg atempo dari file asli. Total sound effect sekarang 36.
