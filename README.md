@@ -20,3 +20,7 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v5 — Bazooka
 - Tambah Bazooka (1,67 detik, MP3 28 KB, upload Alam 2 Des 2026). Tidak dipotong — tidak ada bagian hening.
+
+## v6 — Coin Mario Bros
+- Tambah Coin Mario Bros (0,88 detik, MP3 15 KB, upload Alam 2 Des 2026). Aslinya 2,48 detik, dipotong 1,02 detik hening awal + 0,58 detik hening akhir.
+- Catatan: suara koin Mario adalah milik Nintendo — beda dengan Domino/Lego/Bazooka yang generik.
