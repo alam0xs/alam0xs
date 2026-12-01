@@ -41,3 +41,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v11 — Kodok Acumalaka Slowed 2x, 3x, 5x
 - Tambah Slowed 2x (5,63 detik, 89 KB), Slowed 3x (8,42 detik, 133 KB), Slowed 5x (14,04 detik, 221 KB) — dibuat pakai ffmpeg atempo berantai (atempo min 0,5, jadi 3x dan 5x pakai 2-3 filter). Total sound effect sekarang 39.
+
+## v12 — Kodok Acumalaka Slowed 4x
+- Tambah Slowed 4x (11,24 detik, 177 KB) — atempo 0,5 x 0,5. Total sound effect sekarang 40.
