@@ -1,15 +1,12 @@
-# Brain Rot 3D Lab
+# Brain Rot 3D Lab — v2 minimalis
 
-Download sampel karakter 3D CC0 low-poly untuk game dan video Brain Rot.
+Tombol ganti: **3D** / **Sound Effect** di atas.
 
-- Semua karakter di `index.html` adalah CC0 dari Quaternius, KayKit, Kenney, dan Codexve.
-- Download diarahkan ke sumber resmi (bukan hosting file biner di repo ini).
-- 1 sound effect sampel: Boing CC0 (Freesound via Honkpad). Sisanya slot kosong untuk upload sendiri.
-- Bukan Spongebob / Avengers — karakter yang terlalu mirip aslinya berisiko hak cipta.
+- 3D: 12 karakter CC0 (Quaternius, Codexve) + link cari Sketchfab (hanya model Downloadable + lisensi CC).
+- Sound: 1 Boing CC0 + 5 slot kosong untuk upload sendiri.
+- Bukan Spongebob / Avengers / GTA — model-model itu di Sketchfab kebanyakan tidak bisa di-download atau lisensinya tidak mengizinkan dipakai ulang.
 
 ## Deploy
 
-- GitHub Pages: repo ini bisa diaktifkan sebagai Pages (Settings > Pages > Deploy from branch > main).
-- Netlify: hubungkan repo ini di Netlify (New site from Git > GitHub > alam0xs/alam0xs). `netlify.toml` sudah disertakan, publish directory = root, tanpa build command.
-
-Live (setelah deploy): https://alam0xs.github.io/ atau URL Netlify dari dashboard Netlify.
+- Netlify: hubungkan repo `alam0xs/alam0xs` di Netlify. `netlify.toml` sudah disertakan, publish = root, tanpa build.
+- GitHub Pages: Settings > Pages > Deploy from branch > main. URL: https://alam0xs.github.io/alam0xs/

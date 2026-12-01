@@ -1,21 +1,25 @@
-// Filter karakter
+// Toggle 3D / Sound Effect
+document.querySelectorAll('.tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const tab = btn.dataset.tab;
+    document.getElementById('tab-3d').hidden = tab !== '3d';
+    document.getElementById('tab-sound').hidden = tab !== 'sound';
+  });
+});
+
+// Filter
 const q = document.getElementById('q');
-const cards = Array.from(document.querySelectorAll('#grid .card'));
-const count = document.getElementById('count');
-function update() {
-  const v = (q.value || '').toLowerCase().trim();
-  let n = 0;
-  cards.forEach(c => {
+q.addEventListener('input', () => {
+  const v = q.value.toLowerCase().trim();
+  document.querySelectorAll('#tab-3d .item').forEach(c => {
     const show = !v || (c.dataset.name + ' ' + c.textContent.toLowerCase()).includes(v);
     c.style.display = show ? '' : 'none';
-    if (show) n++;
   });
-  count.textContent = n + ' karakter';
-}
-q.addEventListener('input', update);
-update();
+});
 
-// Boing sintetis via WebAudio — tanpa file MP3, supaya bisa diputar langsung di situs
+// Boing sintetis via WebAudio
 document.getElementById('playBoing').addEventListener('click', () => {
   const ctx = new (window.AudioContext || window.webkitAudioContext)();
   const o = ctx.createOscillator();
