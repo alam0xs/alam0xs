@@ -44,3 +44,11 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v12 — Kodok Acumalaka Slowed 4x
 - Tambah Slowed 4x (11,24 detik, 177 KB) — atempo 0,5 x 0,5. Total sound effect sekarang 40.
+
+## v13 — Slowed 4x & 5x dihapus, Slowed 2x & 3x + reverb
+- Hapus Kodok Acumalaka Slowed 4x dan 5x dari website (file asli tetap tersimpan di Library).
+- Slowed 2x (6,0 detik, 95 KB) dan Slowed 3x (8,8 detik, 139 KB) dibuat ulang dengan efek reverb/gema (ffmpeg aecho multi-tap). Total sound effect sekarang 38.
+
+## v14 — Cat Sound + v13 ikut terdorong
+- Tambah Cat Sound / Suara Kucing (14,17 detik, MP3 223 KB, upload Alam 2 Des 2026). Aslinya 15,98 detik, dipotong di 14,35 detik — setelah jeda hening 0,56 detik ada bunyi keras 1 detik di akhir yang terdengar seperti outro suara "don't forget to subscribe". Total sound effect sekarang 39.
+- Push ini juga membawa perubahan v13 (hapus Slowed 4x/5x, reverb Slowed 2x/3x) yang push-nya sempat kedaluwarsa persetujuannya.
