@@ -52,3 +52,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 ## v14 — Cat Sound + v13 ikut terdorong
 - Tambah Cat Sound / Suara Kucing (14,17 detik, MP3 223 KB, upload Alam 2 Des 2026). Aslinya 15,98 detik, dipotong di 14,35 detik — setelah jeda hening 0,56 detik ada bunyi keras 1 detik di akhir yang terdengar seperti outro suara "don't forget to subscribe". Total sound effect sekarang 39.
 - Push ini juga membawa perubahan v13 (hapus Slowed 4x/5x, reverb Slowed 2x/3x) yang push-nya sempat kedaluwarsa persetujuannya.
+
+## v15 — Cat Sound 2
+- Tambah Cat Sound 2 / Suara Kucing 2 (24,05 detik, MP3 377 KB, upload Alam 2 Des 2026). Aslinya 24,43 detik, buang 0,38 detik hening di akhir. Isinya rata dari awal sampai akhir, tidak ada outro seperti file kucing pertama. Total sound effect sekarang 40.
