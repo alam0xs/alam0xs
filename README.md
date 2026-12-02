@@ -55,3 +55,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v15 — Cat Sound 2
 - Tambah Cat Sound 2 / Suara Kucing 2 (24,05 detik, MP3 377 KB, upload Alam 2 Des 2026). Aslinya 24,43 detik, buang 0,38 detik hening di akhir. Isinya rata dari awal sampai akhir, tidak ada outro seperti file kucing pertama. Total sound effect sekarang 40.
+
+## v16 — Angry Birds Slingshot & Tank Firing
+- Tambah Angry Birds Slingshot (1,60 detik, 27 KB — dipotong dari 4,67 detik, buang jeda hening 1,95 detik di tengah + 1,12 detik di akhir, 2 bagian bunyi digabung) dan Tank Firing (1,61 detik, 27 KB, tidak dipotong). Total sound effect sekarang 42.
