@@ -65,3 +65,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v18 — Barrett 50 Cal (dari YouTube)
 - Tambah Barrett 50 Cal Sniper (1,89 detik, MP3 31 KB) — diunduh dari YouTube https://youtu.be/DXBFpREuIVc (Sound Effects Factory, "SOUND EFFECT - Barrett 50 Cal Sniper Gun Fire Shot", channel-nya menawarkan free download). Dipotong dari 3,92 detik (buang 0,76 detik hening awal + 1,27 detik akhir). Total sound effect sekarang 45.
+
+## v19 — Tiki (satu kata)
+- Tambah Tiki (0,39 detik, MP3 7 KB) — satu kata "tiki" pertama dari lagu TIKI TIKI Sped Up (QMIIR, youtu.be/Eyfh4071XBw), dipotong dari detik 0,83-1,22. Posisi ditentukan dari lirik sinkron versi slowed (baris pertama mulai 1,28 dtk, rasio durasi slowed/sped-up 122/85) + analisis envelope RMS. Total sound effect sekarang 46.
