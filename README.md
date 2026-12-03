@@ -74,3 +74,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v21 — Tiki dipanjangkan jadi 2 detik
 - Tiki dipanjangkan lagi jadi 2,00 detik (MP3 33 KB), potongan 0,83-2,83 — Alam yang potong sendiri nanti. Total sound effect tetap 46.
+
+## v22 — Tiki diulang dari detik 0-3
+- Tiki diulang: potongan 0-3 detik dari awal lagu (MP3 48 KB) — Alam yang potong sendiri nanti. Total sound effect tetap 46.
