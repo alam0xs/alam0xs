@@ -62,3 +62,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 ## v17 — Hapus semua Kodok Acumalaka, ganti 7 bagian Kata Acumalaka
 - Hapus dari website: Kodok Acumalaka, 2x, 3x, Slowed 2x + Reverb, Slowed 3x + Reverb (5 kartu). File MP3-nya tetap tersimpan di Library.
 - Tambah Kata Acumalaka 1-7 (0,70 / 1,26 / 2,16 / 2,30 / 3,58 / 4,80 / 5,03 detik), dipotong dari file 24,13 detik mengikuti jeda hening alami. Total sound effect sekarang 44.
+
+## v18 — Barrett 50 Cal (dari YouTube)
+- Tambah Barrett 50 Cal Sniper (1,89 detik, MP3 31 KB) — diunduh dari YouTube https://youtu.be/DXBFpREuIVc (Sound Effects Factory, "SOUND EFFECT - Barrett 50 Cal Sniper Gun Fire Shot", channel-nya menawarkan free download). Dipotong dari 3,92 detik (buang 0,76 detik hening awal + 1,27 detik akhir). Total sound effect sekarang 45.
