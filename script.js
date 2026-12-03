@@ -13,8 +13,8 @@ document.querySelectorAll('.tab').forEach(btn => {
 const q = document.getElementById('q');
 q.addEventListener('input', () => {
   const v = q.value.toLowerCase().trim();
-  document.querySelectorAll('#tab-3d .item').forEach(c => {
-    const show = !v || (c.dataset.name + ' ' + c.textContent.toLowerCase()).includes(v);
+  document.querySelectorAll('.item').forEach(c => {
+    const show = !v || ((c.dataset.name || '') + ' ' + c.textContent.toLowerCase()).includes(v);
     c.style.display = show ? '' : 'none';
   });
 });

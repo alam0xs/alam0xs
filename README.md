@@ -84,3 +84,9 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 ## v24 — Falling Bomb tanpa dipotong
 - Falling Bomb diganti versi UTUH 7,07 detik (MP3 112 KB) — siulan bom jatuh + jeda + ledakan besar, tanpa ada yang dipotong. Total sound effect tetap 47. (v23 sempat memotong jeda hening 0,78 detik di tengah.)
 - Cache-bust: script.js dimuat sebagai script.js?v=24 supaya browser tidak pakai versi lama yang ke-cache.
+
+## v25 — Urutan terbaru di atas + pencarian diperbaiki
+- Daftar Sound Effect diurutkan TERBARU di atas: Falling Bomb paling atas, lalu Tiki, Barrett, Kata 7-1, dst, Boing paling bawah.
+- BUG PENCARIAN DIPERBAIKI: filter pencarian ternyata hanya mencari di tab 3D (`#tab-3d .item`), jadi mengetik di tab Sound Effect tidak memfilter apa-apa — sekarang mencari di semua kartu (`.item`) di kedua tab; juga `dataset.name` yang kosong tidak lagi jadi kata "undefined" yang bisa ke-match.
+- KOREKSI HITUNGAN: total sebenarnya 46 sound effect (1 dari Muse + 45 upload Alam), bukan 47 — Tiki #45, Falling Bomb #46.
+- Cache-bust: script.js?v=25.
