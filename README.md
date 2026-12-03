@@ -68,3 +68,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v19 — Tiki (satu kata)
 - Tambah Tiki (0,39 detik, MP3 7 KB) — satu kata "tiki" pertama dari lagu TIKI TIKI Sped Up (QMIIR, youtu.be/Eyfh4071XBw), dipotong dari detik 0,83-1,22. Posisi ditentukan dari lirik sinkron versi slowed (baris pertama mulai 1,28 dtk, rasio durasi slowed/sped-up 122/85) + analisis envelope RMS. Total sound effect sekarang 46.
+
+## v20 — Tiki diperpanjang
+- Tiki dipanjangkan 0,39 -> 0,85 detik (MP3 15 KB), potongan detik 0,83-1,68 — potongan pertama ternyata hanya "Tik", "ki"-nya ada di 1,25-1,65 detik. Total sound effect tetap 46.
