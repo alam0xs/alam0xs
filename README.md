@@ -77,3 +77,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v22 — Tiki diulang dari detik 0-3
 - Tiki diulang: potongan 0-3 detik dari awal lagu (MP3 48 KB) — Alam yang potong sendiri nanti. Total sound effect tetap 46.
+
+## v23 — Falling Bomb (#47)
+- Falling Bomb masuk (#47): 6,17 detik, MP3 98 KB, dari YouTube youtu.be/YI6PbKl1QDA (UltimateSoundFX, royalty-free) — bunyi bom jatuh 0-3,51 detik + ledakan besar 4,29-6,95 detik; jeda hening 0,78 detik di tengah dibuang. Total sound effect 47.
