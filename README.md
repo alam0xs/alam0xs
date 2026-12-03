@@ -58,3 +58,7 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v16 — Angry Birds Slingshot & Tank Firing
 - Tambah Angry Birds Slingshot (1,60 detik, 27 KB — dipotong dari 4,67 detik, buang jeda hening 1,95 detik di tengah + 1,12 detik di akhir, 2 bagian bunyi digabung) dan Tank Firing (1,61 detik, 27 KB, tidak dipotong). Total sound effect sekarang 42.
+
+## v17 — Hapus semua Kodok Acumalaka, ganti 7 bagian Kata Acumalaka
+- Hapus dari website: Kodok Acumalaka, 2x, 3x, Slowed 2x + Reverb, Slowed 3x + Reverb (5 kartu). File MP3-nya tetap tersimpan di Library.
+- Tambah Kata Acumalaka 1-7 (0,70 / 1,26 / 2,16 / 2,30 / 3,58 / 4,80 / 5,03 detik), dipotong dari file 24,13 detik mengikuti jeda hening alami. Total sound effect sekarang 44.
