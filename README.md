@@ -80,3 +80,7 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v23 — Falling Bomb (#47)
 - Falling Bomb masuk (#47): 6,17 detik, MP3 98 KB, dari YouTube youtu.be/YI6PbKl1QDA (UltimateSoundFX, royalty-free) — bunyi bom jatuh 0-3,51 detik + ledakan besar 4,29-6,95 detik; jeda hening 0,78 detik di tengah dibuang. Total sound effect 47.
+
+## v24 — Falling Bomb tanpa dipotong
+- Falling Bomb diganti versi UTUH 7,07 detik (MP3 112 KB) — siulan bom jatuh + jeda + ledakan besar, tanpa ada yang dipotong. Total sound effect tetap 47. (v23 sempat memotong jeda hening 0,78 detik di tengah.)
+- Cache-bust: script.js dimuat sebagai script.js?v=24 supaya browser tidak pakai versi lama yang ke-cache.
