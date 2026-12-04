@@ -90,3 +90,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 - BUG PENCARIAN DIPERBAIKI: filter pencarian ternyata hanya mencari di tab 3D (`#tab-3d .item`), jadi mengetik di tab Sound Effect tidak memfilter apa-apa — sekarang mencari di semua kartu (`.item`) di kedua tab; juga `dataset.name` yang kosong tidak lagi jadi kata "undefined" yang bisa ke-match.
 - KOREKSI HITUNGAN: total sebenarnya 46 sound effect (1 dari Muse + 45 upload Alam), bukan 47 — Tiki #45, Falling Bomb #46.
 - Cache-bust: script.js?v=25.
+
+## v26 — Tom Scream Speed Up + Reverb (#47)
+- Tom Scream masuk (#47): 1,85 detik, MP3 30 KB, dari YouTube youtu.be/pnH0cnJck6g ("TOM SCREAM SOUND EFFECT") — teriakan Tom 1,30-3,50 detik (buang hening awal 1,30 detik + akhir 2,70 detik), speed up 2x, lalu reverb (konvolusi, tail ~0,75 detik). Ditaruh paling atas (terbaru dulu). Total sound effect 47.
