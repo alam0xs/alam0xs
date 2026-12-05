@@ -93,3 +93,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v26 — Tom Scream Speed Up + Reverb (#47)
 - Tom Scream masuk (#47): 1,85 detik, MP3 30 KB, dari YouTube youtu.be/pnH0cnJck6g ("TOM SCREAM SOUND EFFECT") — teriakan Tom 1,30-3,50 detik (buang hening awal 1,30 detik + akhir 2,70 detik), speed up 2x, lalu reverb (konvolusi, tail ~0,75 detik). Ditaruh paling atas (terbaru dulu). Total sound effect 47.
+
+## v27 — Mi Bombo (#48)
+- Mi Bombo masuk (#48): 1,05 detik, MP3 18 KB, dari YouTube youtu.be/9qlJcWiBcGM ("Mi Bombo" Sound Effect) — tanpa dipotong (tidak ada hening), volume dinaikkan x2 (peak -6,4 -> -0,8 dB). Ditaruh paling atas (terbaru dulu). Total sound effect 48.
