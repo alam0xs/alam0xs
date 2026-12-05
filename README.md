@@ -96,3 +96,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v27 — Mi Bombo (#48)
 - Mi Bombo masuk (#48): 1,05 detik, MP3 18 KB, dari YouTube youtu.be/9qlJcWiBcGM ("Mi Bombo" Sound Effect) — tanpa dipotong (tidak ada hening), volume dinaikkan x2 (peak -6,4 -> -0,8 dB). Ditaruh paling atas (terbaru dulu). Total sound effect 48.
+
+## v28 — Mi Bombo Speed Up 2x (#49)
+- Mi Bombo Speed Up 2x masuk (#49): 0,51 detik, MP3 9 KB, dari YouTube youtu.be/9qlJcWiBcGM — versi 2x dari Mi Bombo #48 (atempo 2.0, volume x2). Ditaruh paling atas (terbaru dulu). Total sound effect 49.
