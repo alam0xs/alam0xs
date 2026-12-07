@@ -99,3 +99,8 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v28 — Mi Bombo Speed Up 2x (#49)
 - Mi Bombo Speed Up 2x masuk (#49): 0,51 detik, MP3 9 KB, dari YouTube youtu.be/9qlJcWiBcGM — versi 2x dari Mi Bombo #48 (atempo 2.0, volume x2). Ditaruh paling atas (terbaru dulu). Total sound effect 49.
+
+## v29 — Correct & Incorrect (#50-51)
+- Correct masuk (#50): 1,00 detik, MP3 17 KB — bunyi benar / ding (nada 880-1120 Hz), potongan 3,55-4,55 detik dari YouTube youtu.be/jBsOdep6YqI ("Correct and Incorrect sound effect").
+- Incorrect masuk (#51): 0,95 detik, MP3 16 KB — bunyi salah / buzz (nada turun 660 -> 370 Hz), potongan 7,15-8,10 detik dari video yang sama.
+- Keduanya ditaruh paling atas (Correct di atas Incorrect). Total sound effect 51.
