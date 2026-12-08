@@ -104,3 +104,7 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 - Correct masuk (#50): 1,00 detik, MP3 17 KB — bunyi benar / ding (nada 880-1120 Hz), potongan 3,55-4,55 detik dari YouTube youtu.be/jBsOdep6YqI ("Correct and Incorrect sound effect").
 - Incorrect masuk (#51): 0,95 detik, MP3 16 KB — bunyi salah / buzz (nada turun 660 -> 370 Hz), potongan 7,15-8,10 detik dari video yang sama.
 - Keduanya ditaruh paling atas (Correct di atas Incorrect). Total sound effect 51.
+
+## v30 — PERBAIKAN: tab Sound Effect mati total (bug nama ganda)
+- PENYEBAB: "Correct" baru (v29) memakai nama variabel yang sama dengan "Correct Answer Tone" lama (v7) — `CORRECT_B64`/`CORRECT_URL` dobel — sehingga seluruh script.js gagal dibaca browser: tab Sound Effect tidak bisa ditekan, semua tombol Play mati. Tombol `playCorrect`/`dlCorrect` juga dobel di HTML.
+- PERBAIKAN: "Correct" baru diganti namanya jadi `CORRECT_DING_B64`/`CORRECT_DING_URL` dan tombolnya `playCorrectDing`/`dlCorrectDing`; "Correct Answer Tone" lama tetap. Dicek: `node --check` lolos, tidak ada lagi nama variabel atau id yang dobel. Cache-bust: script.js?v=30.
