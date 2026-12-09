@@ -116,3 +116,7 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v32 — PERBAIKAN: style.css kena cache lama
 - Desain v31 sudah live, tapi barisnya masih tampil seperti kartu lama (tombol menumpuk vertikal) karena `style.css` tidak punya cache-bust — browser memakai CSS lama yang tersimpan. Diperbaiki: `style.css?v=32` (dan `script.js?v=32`). PELAJARAN: setiap ganti desain, cache-bust harus di CSS juga, bukan cuma di JS.
+
+## v33 — Urutan: durasi terpendek di atas
+- Atas permintaan Alam, daftar kini diurutkan berdasarkan durasi ASLI (diukur dari file audio), terpendek di atas — bukan lagi terbaru di atas. Paling atas: Mouse Click 0,20 detik; paling bawah: Cat Sound 2 (24,05 detik). Aturan baru: sound baru ditaruh sesuai durasinya, bukan di paling atas.
+- Subtitle diperbarui: "diurutkan dari yang terpendek". Cache-bust: ?v=33.
