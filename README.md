@@ -108,3 +108,8 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 ## v30 — PERBAIKAN: tab Sound Effect mati total (bug nama ganda)
 - PENYEBAB: "Correct" baru (v29) memakai nama variabel yang sama dengan "Correct Answer Tone" lama (v7) — `CORRECT_B64`/`CORRECT_URL` dobel — sehingga seluruh script.js gagal dibaca browser: tab Sound Effect tidak bisa ditekan, semua tombol Play mati. Tombol `playCorrect`/`dlCorrect` juga dobel di HTML.
 - PERBAIKAN: "Correct" baru diganti namanya jadi `CORRECT_DING_B64`/`CORRECT_DING_URL` dan tombolnya `playCorrectDing`/`dlCorrectDing`; "Correct Answer Tone" lama tetap. Dicek: `node --check` lolos, tidak ada lagi nama variabel atau id yang dobel. Cache-bust: script.js?v=30.
+
+## v31 — Sound Effect saja, desain baru ringkas & minimalis
+- Bagian 3D DIHAPUS total (12 kartu karakter + kotak Sketchfab + tombol tab). Situs kini hanya Sound Effect (51 efek).
+- Desain baru: lebar 560px (dari 720px), daftar jadi baris ringkas — tombol Play bulat hitam 38px, nama + durasi/ukuran, tombol Download bulat. Tanpa kartu besar, tanpa tab.
+- Judul jadi "Sound Effect", footer "alam0xs • 51 sound effect". Pencarian tetap jalan (mencari nama di semua kartu). script.js: kode toggle tab dihapus, semua 50 blok audio + filter dipertahankan. Cache-bust: script.js?v=31.

@@ -1,14 +1,3 @@
-// Toggle 3D / Sound Effect
-document.querySelectorAll('.tab').forEach(btn => {
-  btn.addEventListener('click', () => {
-    document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    const tab = btn.dataset.tab;
-    document.getElementById('tab-3d').hidden = tab !== '3d';
-    document.getElementById('tab-sound').hidden = tab !== 'sound';
-  });
-});
-
 // Filter
 const q = document.getElementById('q');
 q.addEventListener('input', () => {
