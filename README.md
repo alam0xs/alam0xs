@@ -113,3 +113,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 - Bagian 3D DIHAPUS total (12 kartu karakter + kotak Sketchfab + tombol tab). Situs kini hanya Sound Effect (51 efek).
 - Desain baru: lebar 560px (dari 720px), daftar jadi baris ringkas — tombol Play bulat hitam 38px, nama + durasi/ukuran, tombol Download bulat. Tanpa kartu besar, tanpa tab.
 - Judul jadi "Sound Effect", footer "alam0xs • 51 sound effect". Pencarian tetap jalan (mencari nama di semua kartu). script.js: kode toggle tab dihapus, semua 50 blok audio + filter dipertahankan. Cache-bust: script.js?v=31.
+
+## v32 — PERBAIKAN: style.css kena cache lama
+- Desain v31 sudah live, tapi barisnya masih tampil seperti kartu lama (tombol menumpuk vertikal) karena `style.css` tidak punya cache-bust — browser memakai CSS lama yang tersimpan. Diperbaiki: `style.css?v=32` (dan `script.js?v=32`). PELAJARAN: setiap ganti desain, cache-bust harus di CSS juga, bukan cuma di JS.
