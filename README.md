@@ -120,3 +120,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 ## v33 — Urutan: durasi terpendek di atas
 - Atas permintaan Alam, daftar kini diurutkan berdasarkan durasi ASLI (diukur dari file audio), terpendek di atas — bukan lagi terbaru di atas. Paling atas: Mouse Click 0,20 detik; paling bawah: Cat Sound 2 (24,05 detik). Aturan baru: sound baru ditaruh sesuai durasinya, bukan di paling atas.
 - Subtitle diperbarui: "diurutkan dari yang terpendek". Cache-bust: ?v=33.
+
+## v34 — Tom Scream (asli, tanpa modifikasi) (#52)
+- Tom Scream masuk (#52): 2,20 detik, MP3 36 KB — teriakan Tom yang SAMA dengan versi Speed Up + Reverb (#47), tapi kali ini TANPA speed up dan TANPA reverb, dari YouTube youtu.be/pnH0cnJck6g (potongan 1,30-3,50 detik; hanya hening awal/akhir yang dipotong supaya langsung bunyi). Ditaruh sesuai durasinya (antara Kata Acumalaka 3 dan 4). Total sound effect 52.
