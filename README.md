@@ -130,3 +130,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v36 — Tom Scream Speed Up 2x (tanpa efek) (#53)
 - Tom Scream Speed Up 2x masuk (#53): 1,09 detik, MP3 19 KB — teriakan Tom speed up 2x saja, TANPA reverb dan TANPA efek lain, dari versi asli 2,20 detik. Ditaruh sesuai durasinya (antara Mi Bombo 1,05 dan Lego Die 1,09). Total sound effect 53.
+
+## v37 — Terima Kasih Kerana Menonton (#54)
+- Terima Kasih Kerana Menonton masuk (#54): 1,70 detik, MP3 29 KB — ucapan "Terima kasih kerana menonton", dari file Sakeding.aac upload Alam (potongan 0-1,70 detik, hening akhir dipotong, volume x2,5 peak -11 -> -3,5 dB). Ditaruh sesuai durasinya (antara Bazooka 1,67 dan Glitch 1,87). Total sound effect 54.
