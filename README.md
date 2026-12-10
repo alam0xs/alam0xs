@@ -127,3 +127,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 ## v35 — Tom Scream Reverb saja (ganti Speed Up + Reverb)
 - Tom Scream Speed Up + Reverb (#47) DIHAPUS dari situs atas permintaan Alam.
 - Tom Scream Reverb masuk sebagai gantinya: 2,90 detik, MP3 48 KB — teriakan Tom asli + reverb konvolusi saja (TANPA speed up), dari potongan 1,30-3,50 detik + tail reverb ~0,70 detik. Ditaruh sesuai durasinya (antara Metal Pipe Clang 2,79 dan MLG Airhorn 2,97). Total tetap 52 sound effect.
+
+## v36 — Tom Scream Speed Up 2x (tanpa efek) (#53)
+- Tom Scream Speed Up 2x masuk (#53): 1,09 detik, MP3 19 KB — teriakan Tom speed up 2x saja, TANPA reverb dan TANPA efek lain, dari versi asli 2,20 detik. Ditaruh sesuai durasinya (antara Mi Bombo 1,05 dan Lego Die 1,09). Total sound effect 53.
