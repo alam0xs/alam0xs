@@ -123,3 +123,7 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v34 — Tom Scream (asli, tanpa modifikasi) (#52)
 - Tom Scream masuk (#52): 2,20 detik, MP3 36 KB — teriakan Tom yang SAMA dengan versi Speed Up + Reverb (#47), tapi kali ini TANPA speed up dan TANPA reverb, dari YouTube youtu.be/pnH0cnJck6g (potongan 1,30-3,50 detik; hanya hening awal/akhir yang dipotong supaya langsung bunyi). Ditaruh sesuai durasinya (antara Kata Acumalaka 3 dan 4). Total sound effect 52.
+
+## v35 — Tom Scream Reverb saja (ganti Speed Up + Reverb)
+- Tom Scream Speed Up + Reverb (#47) DIHAPUS dari situs atas permintaan Alam.
+- Tom Scream Reverb masuk sebagai gantinya: 2,90 detik, MP3 48 KB — teriakan Tom asli + reverb konvolusi saja (TANPA speed up), dari potongan 1,30-3,50 detik + tail reverb ~0,70 detik. Ditaruh sesuai durasinya (antara Metal Pipe Clang 2,79 dan MLG Airhorn 2,97). Total tetap 52 sound effect.
