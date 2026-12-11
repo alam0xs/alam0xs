@@ -165,3 +165,7 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 - Permintaan Alam: Sound Effect dan 3D Models dipisah jadi dua tab seperti desain lama, dan model 3D tampil sebagai kartu ringkas (artikel) dulu — ketuk ▶ baru penampil 3D terbuka, biar rapih dan minimalis.
 - Judul situs jadi "Brain Rot Lab" dengan tab pill di bawahnya; pencarian hanya tampil di tab Sound Effect.
 - CATATAN: model Minion dari Sketchfab ini data rigging-nya tidak konsisten — di penampil web standar (model-viewer/three.js) sebagian besar bagian tubuh terpencar ribuan unit dari posisi seharusnya (terverifikasi hitungan skinning: mesh badan/jeans/mata utuh, 8 mesh lain terpencar). Bukan karena kompresi (file asli sama saja). Perlu model pengganti atau perbaikan manual.
+
+## v47 — Minion Halloween menggantikan Minion rigged
+- Alam mengirim model pengganti (happy_halloween_october_31_edition.glb): Minion statis 1 mesh tanpa rigging, 451 KB — terverifikasi koheren (bbox tunggal 0,94 x 1,39 x 1,12) sebelum dipasang, jadi tampil utuh di penampil web.
+- Kartu di tab 3D Models kini "Minion Halloween" (451 KB), data model di halloween.js (base64). minion.js lama tidak lagi dirujuk (masih ada di repo, tidak dipakai).

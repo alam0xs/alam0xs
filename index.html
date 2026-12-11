@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sound Effect — Brain Rot Lab</title>
 <meta name="description" content="54 sound effect dan 1 karakter 3D untuk game dan video Brain Rot. Semua bisa di-play &amp; di-download langsung.">
-<link rel="stylesheet" href="style.css?v=46">
+<link rel="stylesheet" href="style.css?v=47">
 </head>
 <body>
 <header>
@@ -297,14 +297,14 @@
 <section id="tab3d" hidden>
   <div class="list">
       <article class="item">
-        <button type="button" class="play" id="toggleMinion" aria-label="Lihat Minion 3D" aria-expanded="false">▶</button>
-        <div class="meta"><h3>Minion</h3><p>Model 3D (.glb) • 1,6 MB</p></div>
-        <a class="dl" id="minionDl" href="#" download="minion.glb" aria-label="Download Minion 3D">⬇</a>
+        <button type="button" class="play" id="toggleMinion" aria-label="Lihat Minion Halloween 3D" aria-expanded="false">▶</button>
+        <div class="meta"><h3>Minion Halloween</h3><p>Model 3D (.glb) • 451 KB</p></div>
+        <a class="dl" id="minionDl" href="#" download="minion-halloween.glb" aria-label="Download Minion Halloween 3D">⬇</a>
       </article>
   </div>
   <div class="viewer-wrap" id="minionWrap" hidden>
-    <model-viewer id="minionViewer" alt="Karakter Minion 3D" camera-controls auto-rotate shadow-intensity="1" touch-action="pan-y" environment-image="neutral" exposure="1.25"></model-viewer>
-    <div class="viewer-loading" id="minionLoading">Memuat Minion 3D…</div>
+    <model-viewer id="minionViewer" alt="Karakter Minion Halloween 3D" camera-controls auto-rotate shadow-intensity="1" touch-action="pan-y" environment-image="neutral" exposure="1.25"></model-viewer>
+    <div class="viewer-loading" id="minionLoading">Memuat Minion Halloween 3D…</div>
     <p class="viewer-hint">Geser untuk memutar, cubit untuk zoom.</p>
   </div>
 </section>
@@ -350,9 +350,9 @@
     lib.src = 'https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js';
     document.body.appendChild(lib);
     var data = document.createElement('script');
-    data.src = 'minion.js?v=45';
+    data.src = 'halloween.js?v=47';
     data.onload = function () {
-      var bin = atob(window.MINION_B64);
+      var bin = atob(window.HALLOWEEN_B64);
       var bytes = new Uint8Array(bin.length);
       for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
       var url = URL.createObjectURL(new Blob([bytes], { type: 'model/gltf-binary' }));
@@ -374,6 +374,6 @@
   });
 })();
 </script>
-<script src="script.js?v=46"></script>
+<script src="script.js?v=47"></script>
 </body>
 </html>
