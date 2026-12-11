@@ -143,3 +143,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v40 — Sakeding: noise di celah antar kata dimatikan (gate)
 - Sakeding dibersihkan lagi karena noise masih kedengeran di v39: noisereduce prop 1,0 + high-pass 120 Hz + noise gate (threshold buka 0,018 / tutup 0,003, attack 5 ms, release 8 ms, lantai -70 dB) + volume x3,5. Celah antar kata kini praktis hening: awal 0,0075 -> 0,0000; jeda 0,15 detik 0,0072 -> 0,0022; jeda 0,85 detik 0,0281 -> 0,0181; ekor 1,50-1,65 detik 0,0358 -> 0,0000. Suara tetap utuh (peak -1,9 dB). 1,70 detik / 28 KB. Total tetap 55 sound effect.
+
+## v41 — Sakeding: pakai versi bersih buatan Alam
+- Sakeding diganti dengan versi bersih buatan Alam sendiri pakai web (file Sakeding.mp3 upload Alam, 11 Des 11:46 WIB): noise sudah hilang total di file aslinya (celah antar kata rms 0,0002), hening awal 0,108 detik dan akhir 0,28 detik dipotong, volume x2 (peak -2,4 dB). Durasi jadi 1,42 detik / 24 KB (sebelumnya 1,70 detik / 28 KB) sehingga kartunya pindah ke urutan sesuai durasi (antara Kata Acumalaka 2 1,26 dan Angry Birds Slingshot 1,60). Total tetap 55 sound effect.
