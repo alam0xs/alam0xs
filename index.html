@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sound Effect — Brain Rot Lab</title>
-<meta name="description" content="51 sound effect untuk game dan video Brain Rot. Semua bisa di-play &amp; di-download langsung.">
-<link rel="stylesheet" href="style.css?v=44">
+<meta name="description" content="54 sound effect dan 1 karakter 3D untuk game dan video Brain Rot. Semua bisa di-play &amp; di-download langsung.">
+<link rel="stylesheet" href="style.css?v=45">
 </head>
 <body>
 <header>
@@ -289,10 +289,59 @@
   </div>
 </main>
 
+<section class="char3d">
+  <h2>3D Character</h2>
+  <div class="viewer-wrap">
+    <model-viewer id="minionViewer" alt="Karakter Minion 3D" camera-controls auto-rotate shadow-intensity="1" touch-action="pan-y"></model-viewer>
+    <div class="viewer-loading" id="minionLoading">Memuat Minion 3D…</div>
+  </div>
+  <div class="char3d-row">
+    <div class="meta"><h3>Minion</h3><p>Model 3D (.glb) • 1,6 MB — geser untuk memutar, cubit untuk zoom</p></div>
+    <a class="dl3d" id="minionDl" href="#" download="minion.glb">⬇ Download</a>
+  </div>
+</section>
+
 <footer>
-  <p>alam0xs • 51 sound effect</p>
+  <p>alam0xs • 54 sound effect + 1 karakter 3D</p>
 </footer>
 
-<script src="script.js?v=44"></script>
+<script>
+(function () {
+  var section = document.querySelector('.char3d');
+  var viewer = document.getElementById('minionViewer');
+  var dl = document.getElementById('minionDl');
+  var note = document.getElementById('minionLoading');
+  var started = false;
+  function loadMinion() {
+    if (started) return;
+    started = true;
+    var lib = document.createElement('script');
+    lib.type = 'module';
+    lib.src = 'https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js';
+    document.body.appendChild(lib);
+    var data = document.createElement('script');
+    data.src = 'minion.js?v=45';
+    data.onload = function () {
+      var bin = atob(window.MINION_B64);
+      var bytes = new Uint8Array(bin.length);
+      for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      var url = URL.createObjectURL(new Blob([bytes], { type: 'model/gltf-binary' }));
+      viewer.setAttribute('src', url);
+      dl.href = url;
+    };
+    document.body.appendChild(data);
+  }
+  viewer.addEventListener('load', function () { if (note) note.style.display = 'none'; });
+  if ('IntersectionObserver' in window && section) {
+    var io = new IntersectionObserver(function (entries) {
+      if (entries.some(function (e) { return e.isIntersecting; })) { loadMinion(); io.disconnect(); }
+    }, { rootMargin: '400px' });
+    io.observe(section);
+  } else {
+    loadMinion();
+  }
+})();
+</script>
+<script src="script.js?v=45"></script>
 </body>
 </html>

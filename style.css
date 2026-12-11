@@ -13,3 +13,10 @@ header p{margin:0 0 14px;color:#666;font-size:14px}
 .play{flex:none;width:38px;height:38px;border-radius:50%;border:0;background:#111;color:#fff;font-size:13px;cursor:pointer;display:flex;align-items:center;justify-content:center;padding-left:2px}
 .dl{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid #ddd;background:#fff;color:#111;font-size:15px;cursor:pointer;display:flex;align-items:center;justify-content:center;text-decoration:none}
 footer{color:#999;font-size:13px;border-top:1px solid #eee}
+.char3d{max-width:560px;margin:0 auto;padding:6px 16px 18px}
+.char3d h2{font-size:20px;margin:14px 0 10px;font-weight:800;letter-spacing:-.02em}
+.char3d model-viewer{display:block;width:100%;height:340px;background:#fafafa;border:1px solid #eee;border-radius:16px}
+.char3d-row{display:flex;align-items:center;gap:12px;padding:12px 2px 0}
+.dl3d{flex:none;border:0;background:#111;color:#fff;font-size:14px;font-weight:600;padding:10px 16px;border-radius:999px;text-decoration:none;cursor:pointer}
+.viewer-wrap{position:relative}
+.viewer-loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#999;font-size:14px;pointer-events:none}

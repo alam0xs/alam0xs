@@ -155,3 +155,8 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v44 — Banana (#56)
 - Banana masuk (#56): 0,75 detik, MP3 13 KB — suara Minion bilang "banana" dari YouTube youtu.be/kDmGvZ_YyhQ "Minion Saying Banana Sound effect" (potongan 0,85-1,60 detik; hening awal 0,88 detik dan akhir 0,97 detik dipotong). Judul "Banana" sesuai permintaan Alam. Ditaruh sesuai durasinya (antara Kata Acumalaka 1 0,70 dan Camera Flash 0,83). Total sound effect 54.
+
+## v45 — Minion 3D Character
+- Bagian "3D Character" masuk di bawah daftar sound effect: karakter Minion tampil dalam penampil 3D (Google model-viewer, bisa diputar/zoom + berputar otomatis) dengan tombol Download file .glb-nya. File .glb tidak bisa di-push langsung (konektor GitHub menolak file biner, sama seperti MP3), jadi modelnya di-embed base64 di minion.js dan dimuat malas (lazy-load) saat bagian 3D mendekati layar, supaya daftar sound tetap ringan.
+- Model dari file upload Alam (minion_-_character_-_rigging_0_2zf0.glb, 11,4 MB, rigged tapi tanpa animasi) dikompres jadi 1,6 MB: tekstur denim 4096 -> 512 dan tekstur mata 2048 -> 1024 (JPEG). File asli 11 MB tetap disimpan Alam di Library (minion-original.glb).
+- Minion adalah karakter Illumination/Universal dari Sketchfab — risiko klaim/takedown sudah disampaikan ke Alam sebelum dipasang.
