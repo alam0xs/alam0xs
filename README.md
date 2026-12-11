@@ -133,3 +133,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v37 — Terima Kasih Kerana Menonton (#54)
 - Terima Kasih Kerana Menonton masuk (#54): 1,70 detik, MP3 29 KB — ucapan "Terima kasih kerana menonton", dari file Sakeding.aac upload Alam (potongan 0-1,70 detik, hening akhir dipotong, volume x2,5 peak -11 -> -3,5 dB). Ditaruh sesuai durasinya (antara Bazooka 1,67 dan Glitch 1,87). Total sound effect 54.
+
+## v38 — Minecraft Villager (#55)
+- Minecraft Villager masuk (#55): 0,50 detik, MP3 9 KB — suara villager Minecraft ("hmm") dari YouTube youtu.be/fiwRZ_j61Dc (potongan 2,10-2,60 detik; hening awal 2,11 detik dan akhir 1,52 detik dipotong, volume x4 peak -14,6 -> -3,0 dB). Ditaruh sesuai durasinya (antara Domino Wood Falling 0,49 dan Mi Bombo Speed Up 2x 0,51). Total sound effect 55.
