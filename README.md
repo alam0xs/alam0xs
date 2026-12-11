@@ -152,3 +152,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v43 — Sakeding: pakai file terbaru dari Alam
 - Sakeding diganti lagi dengan file terbaru buatan Alam sendiri (sakeding.mp3, upload 11 Des 14:51 WIB) atas permintaannya, dipakai apa adanya tanpa potong/boost/denoise (cuma di-encode ulang ke MP3 128k): 1,70 detik / 28 KB, peak -7,0 dB. Kartunya kembali ke urutan sesuai durasi (antara Bazooka 1,67 dan Glitch 1,87). Total tetap 53 sound effect.
+
+## v44 — Banana (#56)
+- Banana masuk (#56): 0,75 detik, MP3 13 KB — suara Minion bilang "banana" dari YouTube youtu.be/kDmGvZ_YyhQ "Minion Saying Banana Sound effect" (potongan 0,85-1,60 detik; hening awal 0,88 detik dan akhir 0,97 detik dipotong). Judul "Banana" sesuai permintaan Alam. Ditaruh sesuai durasinya (antara Kata Acumalaka 1 0,70 dan Camera Flash 0,83). Total sound effect 54.
