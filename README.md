@@ -160,3 +160,8 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 - Bagian "3D Character" masuk di bawah daftar sound effect: karakter Minion tampil dalam penampil 3D (Google model-viewer, bisa diputar/zoom + berputar otomatis) dengan tombol Download file .glb-nya. File .glb tidak bisa di-push langsung (konektor GitHub menolak file biner, sama seperti MP3), jadi modelnya di-embed base64 di minion.js dan dimuat malas (lazy-load) saat bagian 3D mendekati layar, supaya daftar sound tetap ringan.
 - Model dari file upload Alam (minion_-_character_-_rigging_0_2zf0.glb, 11,4 MB, rigged tapi tanpa animasi) dikompres jadi 1,6 MB: tekstur denim 4096 -> 512 dan tekstur mata 2048 -> 1024 (JPEG). File asli 11 MB tetap disimpan Alam di Library (minion-original.glb).
 - Minion adalah karakter Illumination/Universal dari Sketchfab — risiko klaim/takedown sudah disampaikan ke Alam sebelum dipasang.
+
+## v46 — Tab Sound Effect | 3D Models
+- Permintaan Alam: Sound Effect dan 3D Models dipisah jadi dua tab seperti desain lama, dan model 3D tampil sebagai kartu ringkas (artikel) dulu — ketuk ▶ baru penampil 3D terbuka, biar rapih dan minimalis.
+- Judul situs jadi "Brain Rot Lab" dengan tab pill di bawahnya; pencarian hanya tampil di tab Sound Effect.
+- CATATAN: model Minion dari Sketchfab ini data rigging-nya tidak konsisten — di penampil web standar (model-viewer/three.js) sebagian besar bagian tubuh terpencar ribuan unit dari posisi seharusnya (terverifikasi hitungan skinning: mesh badan/jeans/mata utuh, 8 mesh lain terpencar). Bukan karena kompresi (file asli sama saja). Perlu model pengganti atau perbaikan manual.
