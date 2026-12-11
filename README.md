@@ -146,3 +146,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v41 — Sakeding: pakai versi bersih buatan Alam
 - Sakeding diganti dengan versi bersih buatan Alam sendiri pakai web (file Sakeding.mp3 upload Alam, 11 Des 11:46 WIB): noise sudah hilang total di file aslinya (celah antar kata rms 0,0002), hening awal 0,108 detik dan akhir 0,28 detik dipotong, volume x2 (peak -2,4 dB). Durasi jadi 1,42 detik / 24 KB (sebelumnya 1,70 detik / 28 KB) sehingga kartunya pindah ke urutan sesuai durasi (antara Kata Acumalaka 2 1,26 dan Angry Birds Slingshot 1,60). Total tetap 55 sound effect.
+
+## v42 — Tom Scream: sisakan yang asli saja
+- Tom Scream Speed Up 2x (#53) dan Tom Scream Reverb DIHAPUS dari situs atas permintaan Alam; yang tersisa hanya Tom Scream asli (#52, 2,20 detik / 36 KB). Total sound effect 53.
