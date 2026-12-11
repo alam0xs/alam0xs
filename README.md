@@ -140,3 +140,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 ## v39 — Sakeding: judul diubah + noise dihilangkan
 - Kartu "Terima Kasih Kerana Menonton" diubah judulnya jadi "Sakeding" atas permintaan Alam (nama file aslinya).
 - Audio dibersihkan dari noise: noisereduce (profil noise dari ekor hening 1,70-1,89 detik, prop 0,9) — SNR naik dari 31,5 dB ke 41,0 dB, noise ekor turun 6x lipat (rms 0,0026 -> 0,00042); volume x3,5 (peak -2,5 dB). Versi bersih 1,70 detik / 28 KB. Total tetap 55 sound effect.
+
+## v40 — Sakeding: noise di celah antar kata dimatikan (gate)
+- Sakeding dibersihkan lagi karena noise masih kedengeran di v39: noisereduce prop 1,0 + high-pass 120 Hz + noise gate (threshold buka 0,018 / tutup 0,003, attack 5 ms, release 8 ms, lantai -70 dB) + volume x3,5. Celah antar kata kini praktis hening: awal 0,0075 -> 0,0000; jeda 0,15 detik 0,0072 -> 0,0022; jeda 0,85 detik 0,0281 -> 0,0181; ekor 1,50-1,65 detik 0,0358 -> 0,0000. Suara tetap utuh (peak -1,9 dB). 1,70 detik / 28 KB. Total tetap 55 sound effect.
