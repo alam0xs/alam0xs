@@ -149,3 +149,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v42 — Tom Scream: sisakan yang asli saja
 - Tom Scream Speed Up 2x (#53) dan Tom Scream Reverb DIHAPUS dari situs atas permintaan Alam; yang tersisa hanya Tom Scream asli (#52, 2,20 detik / 36 KB). Total sound effect 53.
+
+## v43 — Sakeding: pakai file terbaru dari Alam
+- Sakeding diganti lagi dengan file terbaru buatan Alam sendiri (sakeding.mp3, upload 11 Des 14:51 WIB) atas permintaannya, dipakai apa adanya tanpa potong/boost/denoise (cuma di-encode ulang ke MP3 128k): 1,70 detik / 28 KB, peak -7,0 dB. Kartunya kembali ke urutan sesuai durasi (antara Bazooka 1,67 dan Glitch 1,87). Total tetap 53 sound effect.
