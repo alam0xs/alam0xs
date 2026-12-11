@@ -136,3 +136,7 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v38 — Minecraft Villager (#55)
 - Minecraft Villager masuk (#55): 0,50 detik, MP3 9 KB — suara villager Minecraft ("hmm") dari YouTube youtu.be/fiwRZ_j61Dc (potongan 2,10-2,60 detik; hening awal 2,11 detik dan akhir 1,52 detik dipotong, volume x4 peak -14,6 -> -3,0 dB). Ditaruh sesuai durasinya (antara Domino Wood Falling 0,49 dan Mi Bombo Speed Up 2x 0,51). Total sound effect 55.
+
+## v39 — Sakeding: judul diubah + noise dihilangkan
+- Kartu "Terima Kasih Kerana Menonton" diubah judulnya jadi "Sakeding" atas permintaan Alam (nama file aslinya).
+- Audio dibersihkan dari noise: noisereduce (profil noise dari ekor hening 1,70-1,89 detik, prop 0,9) — SNR naik dari 31,5 dB ke 41,0 dB, noise ekor turun 6x lipat (rms 0,0026 -> 0,00042); volume x3,5 (peak -2,5 dB). Versi bersih 1,70 detik / 28 KB. Total tetap 55 sound effect.
