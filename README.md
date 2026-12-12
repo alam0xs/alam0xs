@@ -173,3 +173,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 ## v48 — Backsound Dunia Lain #57
 - Permintaan Alam: 50 detik pertama video "Backsound [Masih] Dunia lain versi ASLI lengkap, The Thing - Emporio Ensemble" (youtu.be/peVvPCX7qpw) masuk sound effect.
 - Potong 0-50 detik, volume x1,7 (peak -1,8 dB), MP3 128k stereo, 50,0 detik / 782 KB — terpanjang di daftar, posisi paling bawah. Total 55 sound effect.
+
+## v49 — 4 sound baru kiriman Alam
+- Among Us Role Reveal #58 (3,45 dtk/55 KB; hening ekor 0,86 dtk dipotong, volume x2, dari 320k ke 128k), Ay Ay Ay Help Help #59 (6,75 dtk/107 KB; ekor hening dipotong, volume x4,5 karena sangat pelan), Do You Hear The Whistle #60 (9,99 dtk/157 KB; volume x1,4), Ayyy Ayyy Ayyy Scream #61 (17,27 dtk/270 KB; apa adanya). Total 59 sound effect, semua disisipkan sesuai urutan durasi.

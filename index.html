@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sound Effect — Brain Rot Lab</title>
-<meta name="description" content="55 sound effect dan 1 karakter 3D untuk game dan video Brain Rot. Semua bisa di-play &amp; di-download langsung.">
-<link rel="stylesheet" href="style.css?v=48">
+<meta name="description" content="59 sound effect dan 1 karakter 3D untuk game dan video Brain Rot. Semua bisa di-play &amp; di-download langsung.">
+<link rel="stylesheet" href="style.css?v=49">
 </head>
 <body>
 <header>
   <h1>Brain Rot Lab</h1>
-  <p id="subtitle">55 sound effect — diurutkan dari yang terpendek, semua bisa di-play &amp; di-download langsung.</p>
+  <p id="subtitle">59 sound effect — diurutkan dari yang terpendek, semua bisa di-play &amp; di-download langsung.</p>
   <nav class="tabs" aria-label="Kategori">
     <button type="button" class="tab active" id="tabBtnSound">Sound Effect</button>
     <button type="button" class="tab" id="tabBtn3d">3D Models</button>
@@ -242,6 +242,11 @@
         <button type="button" class="dl" id="dlPipeFall" aria-label="Download Metal Pipe Falling">⬇</button>
       </article>
       <article class="item">
+        <button type="button" class="play" id="playAmongUsReveal" aria-label="Play Among Us Role Reveal">▶</button>
+        <div class="meta"><h3>Among Us Role Reveal</h3><p>3,5 detik • 55 KB</p></div>
+        <button type="button" class="dl" id="dlAmongUsReveal" aria-label="Download Among Us Role Reveal">⬇</button>
+      </article>
+      <article class="item">
         <button type="button" class="play" id="playKata5" aria-label="Play Kata Acumalaka 5">▶</button>
         <div class="meta"><h3>Kata Acumalaka 5</h3><p>3,6 detik • 59 KB</p></div>
         <button type="button" class="dl" id="dlKata5" aria-label="Download Kata Acumalaka 5">⬇</button>
@@ -272,9 +277,19 @@
         <button type="button" class="dl" id="dlKata7" aria-label="Download Kata Acumalaka 7">⬇</button>
       </article>
       <article class="item">
+        <button type="button" class="play" id="playAyHelp" aria-label="Play Ay Ay Ay Help Help">▶</button>
+        <div class="meta"><h3>Ay Ay Ay Help Help</h3><p>6,8 detik • 107 KB</p></div>
+        <button type="button" class="dl" id="dlAyHelp" aria-label="Download Ay Ay Ay Help Help">⬇</button>
+      </article>
+      <article class="item">
         <button type="button" class="play" id="playBomb" aria-label="Play Falling Bomb">▶</button>
         <div class="meta"><h3>Falling Bomb</h3><p>7,1 detik • 112 KB</p></div>
         <button type="button" class="dl" id="dlBomb" aria-label="Download Falling Bomb">⬇</button>
+      </article>
+      <article class="item">
+        <button type="button" class="play" id="playWhistle" aria-label="Play Do You Hear The Whistle">▶</button>
+        <div class="meta"><h3>Do You Hear The Whistle</h3><p>10,0 detik • 157 KB</p></div>
+        <button type="button" class="dl" id="dlWhistle" aria-label="Download Do You Hear The Whistle">⬇</button>
       </article>
       <article class="item">
         <button type="button" class="play" id="playHeavenly" aria-label="Play Heavenly Music">▶</button>
@@ -285,6 +300,11 @@
         <button type="button" class="play" id="playCat" aria-label="Play Cat Sound (Suara Kucing)">▶</button>
         <div class="meta"><h3>Cat Sound (Suara Kucing)</h3><p>14,2 detik • 223 KB</p></div>
         <button type="button" class="dl" id="dlCat" aria-label="Download Cat Sound (Suara Kucing)">⬇</button>
+      </article>
+      <article class="item">
+        <button type="button" class="play" id="playAyyyScream" aria-label="Play Ayyy Ayyy Ayyy Scream">▶</button>
+        <div class="meta"><h3>Ayyy Ayyy Ayyy Scream</h3><p>17,3 detik • 270 KB</p></div>
+        <button type="button" class="dl" id="dlAyyyScream" aria-label="Download Ayyy Ayyy Ayyy Scream">⬇</button>
       </article>
       <article class="item">
         <button type="button" class="play" id="playCat2" aria-label="Play Cat Sound 2 (Suara Kucing 2)">▶</button>
@@ -316,7 +336,7 @@
 </main>
 
 <footer>
-  <p>alam0xs • 55 sound effect + 1 karakter 3D</p>
+  <p>alam0xs • 59 sound effect + 1 karakter 3D</p>
 </footer>
 
 <script>
@@ -335,7 +355,7 @@
     btnSound.classList.toggle('active', sound);
     btn3d.classList.toggle('active', !sound);
     subtitle.textContent = sound
-      ? '55 sound effect — diurutkan dari yang terpendek, semua bisa di-play & di-download langsung.'
+      ? '59 sound effect — diurutkan dari yang terpendek, semua bisa di-play & di-download langsung.'
       : '1 model 3D — ketuk ▶ untuk melihat karakternya, ⬇ untuk download.';
   }
   btnSound.addEventListener('click', function () { showTab('sound'); });
@@ -379,6 +399,6 @@
   });
 })();
 </script>
-<script src="script.js?v=48"></script>
+<script src="script.js?v=49"></script>
 </body>
 </html>
