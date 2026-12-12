@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sound Effect — Brain Rot Lab</title>
-<meta name="description" content="54 sound effect dan 1 karakter 3D untuk game dan video Brain Rot. Semua bisa di-play &amp; di-download langsung.">
-<link rel="stylesheet" href="style.css?v=47">
+<meta name="description" content="55 sound effect dan 1 karakter 3D untuk game dan video Brain Rot. Semua bisa di-play &amp; di-download langsung.">
+<link rel="stylesheet" href="style.css?v=48">
 </head>
 <body>
 <header>
   <h1>Brain Rot Lab</h1>
-  <p id="subtitle">54 sound effect — diurutkan dari yang terpendek, semua bisa di-play &amp; di-download langsung.</p>
+  <p id="subtitle">55 sound effect — diurutkan dari yang terpendek, semua bisa di-play &amp; di-download langsung.</p>
   <nav class="tabs" aria-label="Kategori">
     <button type="button" class="tab active" id="tabBtnSound">Sound Effect</button>
     <button type="button" class="tab" id="tabBtn3d">3D Models</button>
@@ -291,6 +291,11 @@
         <div class="meta"><h3>Cat Sound 2 (Suara Kucing 2)</h3><p>24,1 detik • 377 KB</p></div>
         <button type="button" class="dl" id="dlCat2" aria-label="Download Cat Sound 2 (Suara Kucing 2)">⬇</button>
       </article>
+      <article class="item">
+        <button type="button" class="play" id="playDuniaLain" aria-label="Play Backsound Dunia Lain">▶</button>
+        <div class="meta"><h3>Backsound Dunia Lain</h3><p>50,0 detik • 782 KB</p></div>
+        <button type="button" class="dl" id="dlDuniaLain" aria-label="Download Backsound Dunia Lain">⬇</button>
+      </article>
   </div>
 </section>
 
@@ -311,7 +316,7 @@
 </main>
 
 <footer>
-  <p>alam0xs • 54 sound effect + 1 karakter 3D</p>
+  <p>alam0xs • 55 sound effect + 1 karakter 3D</p>
 </footer>
 
 <script>
@@ -330,7 +335,7 @@
     btnSound.classList.toggle('active', sound);
     btn3d.classList.toggle('active', !sound);
     subtitle.textContent = sound
-      ? '54 sound effect — diurutkan dari yang terpendek, semua bisa di-play & di-download langsung.'
+      ? '55 sound effect — diurutkan dari yang terpendek, semua bisa di-play & di-download langsung.'
       : '1 model 3D — ketuk ▶ untuk melihat karakternya, ⬇ untuk download.';
   }
   btnSound.addEventListener('click', function () { showTab('sound'); });
@@ -374,6 +379,6 @@
   });
 })();
 </script>
-<script src="script.js?v=47"></script>
+<script src="script.js?v=48"></script>
 </body>
 </html>

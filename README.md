@@ -169,3 +169,7 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 ## v47 — Minion Halloween menggantikan Minion rigged
 - Alam mengirim model pengganti (happy_halloween_october_31_edition.glb): Minion statis 1 mesh tanpa rigging, 451 KB — terverifikasi koheren (bbox tunggal 0,94 x 1,39 x 1,12) sebelum dipasang, jadi tampil utuh di penampil web.
 - Kartu di tab 3D Models kini "Minion Halloween" (451 KB), data model di halloween.js (base64). minion.js lama tidak lagi dirujuk (masih ada di repo, tidak dipakai).
+
+## v48 — Backsound Dunia Lain #57
+- Permintaan Alam: 50 detik pertama video "Backsound [Masih] Dunia lain versi ASLI lengkap, The Thing - Emporio Ensemble" (youtu.be/peVvPCX7qpw) masuk sound effect.
+- Potong 0-50 detik, volume x1,7 (peak -1,8 dB), MP3 128k stereo, 50,0 detik / 782 KB — terpanjang di daftar, posisi paling bawah. Total 55 sound effect.
