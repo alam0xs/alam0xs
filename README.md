@@ -176,3 +176,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v49 — 4 sound baru kiriman Alam
 - Among Us Role Reveal #58 (3,45 dtk/55 KB; hening ekor 0,86 dtk dipotong, volume x2, dari 320k ke 128k), Ay Ay Ay Help Help #59 (6,75 dtk/107 KB; ekor hening dipotong, volume x4,5 karena sangat pelan), Do You Hear The Whistle #60 (9,99 dtk/157 KB; volume x1,4), Ayyy Ayyy Ayyy Scream #61 (17,27 dtk/270 KB; apa adanya). Total 59 sound effect, semua disisipkan sesuai urutan durasi.
+
+## v50 — Siuuu (#62)
+- Siuuu masuk (#62): 1,50 detik / 25 KB, dari file Siuuuu.mp3 kiriman Alam, judul "Siuuu" sesuai permintaannya. Cover gambar dibuang, volume dinaikkan +14 dB (file aslinya pelan, peak -15,3 dB jadi -1,8 dB), encode ulang MP3 128k. Ditaruh sesuai durasinya (antara Kata Acumalaka 2 1,3 dan Angry Birds Slingshot 1,6). Total 60 sound effect.
