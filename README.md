@@ -183,3 +183,7 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 ## v51 — 9 sound baru dari zip kiriman Alam
 - Camera Shutter #63 (0,36 dtk/7 KB, hening awal dipotong), Yellow Undertale #64 (1,14/19 KB, hening awal dipotong), Awkward Naruto Moment #65 (1,54/25 KB, hening awal dipotong), Notification Bell #66 (1,60/26 KB, ekor hening 1,07 dtk dipotong), Level Change #67 (1,60/26 KB, volume x3,5), Bell Sound From Edits #68 (2,26/37 KB, volume x2), SpongeBob Disgusting #69 (2,60/45 KB, apa adanya), Cave Sound #70 (2,85/46 KB, ekor dipotong, volume x2,2), Clavier #71 (5,62/89 KB, apa adanya). Total 69 sound effect.
 - Sound baru masuk file sounds2.js (base64 + wiring, dimuat setelah script.js) supaya script.js tidak makin besar kena batas push 413.
+
+## v52 — hapus 11 sound, tambah 54 dari sound.zip
+- Dihapus: Falling Bomb, Kata Acumalaka 2/3/5/6/7, Tiki, Metal Pipe Falling, Boing!, Blade Slide, Mi Bombo Speed Up 2x (kartu + wiring + base64 dibuang dari script.js, ukurannya menyusut).
+- Ditambah 54 sound dari zip kiriman Alam 18 Des (55 file; z-uhh.mp3 identik byte dengan classic_hurt.mp3, digabung jadi Classic Hurt). Total 112 sound effect. Yang pelan volumenya dinaikkan, hening awal/ekor dipotong, sisanya apa adanya. Semua masuk sounds2.js.
