@@ -179,3 +179,7 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v50 — Siuuu (#62)
 - Siuuu masuk (#62): 1,50 detik / 25 KB, dari file Siuuuu.mp3 kiriman Alam, judul "Siuuu" sesuai permintaannya. Cover gambar dibuang, volume dinaikkan +14 dB (file aslinya pelan, peak -15,3 dB jadi -1,8 dB), encode ulang MP3 128k. Ditaruh sesuai durasinya (antara Kata Acumalaka 2 1,3 dan Angry Birds Slingshot 1,6). Total 60 sound effect.
+
+## v51 — 9 sound baru dari zip kiriman Alam
+- Camera Shutter #63 (0,36 dtk/7 KB, hening awal dipotong), Yellow Undertale #64 (1,14/19 KB, hening awal dipotong), Awkward Naruto Moment #65 (1,54/25 KB, hening awal dipotong), Notification Bell #66 (1,60/26 KB, ekor hening 1,07 dtk dipotong), Level Change #67 (1,60/26 KB, volume x3,5), Bell Sound From Edits #68 (2,26/37 KB, volume x2), SpongeBob Disgusting #69 (2,60/45 KB, apa adanya), Cave Sound #70 (2,85/46 KB, ekor dipotong, volume x2,2), Clavier #71 (5,62/89 KB, apa adanya). Total 69 sound effect.
+- Sound baru masuk file sounds2.js (base64 + wiring, dimuat setelah script.js) supaya script.js tidak makin besar kena batas push 413.
