@@ -187,3 +187,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 ## v52 — hapus 11 sound, tambah 54 dari sound.zip
 - Dihapus: Falling Bomb, Kata Acumalaka 2/3/5/6/7, Tiki, Metal Pipe Falling, Boing!, Blade Slide, Mi Bombo Speed Up 2x (kartu + wiring + base64 dibuang dari script.js, ukurannya menyusut).
 - Ditambah 54 sound dari zip kiriman Alam 18 Des (55 file; z-uhh.mp3 identik byte dengan classic_hurt.mp3, digabung jadi Classic Hurt). Total 112 sound effect. Yang pelan volumenya dinaikkan, hening awal/ekor dipotong, sisanya apa adanya. Semua masuk sounds2.js.
+
+## v53 — 14 sound dari YouTube Shorts (8w3ryZlzRok)
+- Angry, Cheer, Amazed, Scream, Laugh, Cry, Confused, Hi, Bye, Thinking, Disgust, Shocked, Faint, Evil Laugh — dipotong per segmen hening, judul dari teks di video. Total 126 sound effect. Masuk sounds2.js.
