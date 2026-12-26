@@ -190,3 +190,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v53 — 14 sound dari YouTube Shorts (8w3ryZlzRok)
 - Angry, Cheer, Amazed, Scream, Laugh, Cry, Confused, Hi, Bye, Thinking, Disgust, Shocked, Faint, Evil Laugh — dipotong per segmen hening, judul dari teks di video. Total 126 sound effect. Masuk sounds2.js.
+
+## v54 — Patrick + Dyrroth 1-4 dari file dyrroth.m4a kiriman Alam
+- 5 potongan per segmen hening. Total 131 sound effect. Masuk sounds2.js.
