@@ -193,3 +193,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v54 — Patrick + Dyrroth 1-4 dari file dyrroth.m4a kiriman Alam
 - 5 potongan per segmen hening. Total 131 sound effect. Masuk sounds2.js.
+
+## v55 — Om Nom 1-9 dari YouTube (WtGjMrHTgfA, Cut the Rope Classic Om Nom Sounds)
+- 9 potongan per segmen hening, tanpa label teks di video jadi dinomori. Total 140 sound effect. Masuk sounds2.js.
