@@ -196,3 +196,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v55 — Om Nom 1-9 dari YouTube (WtGjMrHTgfA, Cut the Rope Classic Om Nom Sounds)
 - 9 potongan per segmen hening, tanpa label teks di video jadi dinomori. Total 140 sound effect. Masuk sounds2.js.
+
+## v56 — Minion 1-17 dari YouTube (H_w3JecG6pI, Minions Sound Effect Compilation)
+- 17 potongan per segmen hening, dinomori. Total 157 sound effect. Masuk file baru sounds3.js (sounds2.js sudah 4,52 MB, dekat batas push).
