@@ -199,3 +199,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v56 — Minion 1-17 dari YouTube (H_w3JecG6pI, Minions Sound Effect Compilation)
 - 17 potongan per segmen hening, dinomori. Total 157 sound effect. Masuk file baru sounds3.js (sounds2.js sudah 4,52 MB, dekat batas push).
+
+## v57 — Hapus 10 sound atas permintaan Alam
+- Dihapus: Backsound Dunia Lain, Ayyy Ayyy Ayyy Scream, Minecraft Steve Damage, Minion 12, Minion 9, Roblox Congrats, Angry, Laugh, Hi, Cry (sama dengan Cry Roblox, yang dipertahankan). Total 147 sound effect.
