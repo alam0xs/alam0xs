@@ -202,3 +202,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v57 — Hapus 10 sound atas permintaan Alam
 - Dihapus: Backsound Dunia Lain, Ayyy Ayyy Ayyy Scream, Minecraft Steve Damage, Minion 12, Minion 9, Roblox Congrats, Angry, Laugh, Hi, Cry (sama dengan Cry Roblox, yang dipertahankan). Total 147 sound effect.
+
+## v58 — Spider-Man 3 Meme dari YouTube (w6o8QMBR7_A)
+- 1 sound, volume dinaikkan (aslinya pelan). Total 148 sound effect. Masuk sounds3.js.
