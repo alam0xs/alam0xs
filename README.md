@@ -205,3 +205,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v58 — Spider-Man 3 Meme dari YouTube (w6o8QMBR7_A)
 - 1 sound, volume dinaikkan (aslinya pelan). Total 148 sound effect. Masuk sounds3.js.
+
+## v59 — Angry Birds Victory dari YouTube (yoI8zWA8ySo)
+- 1 sound, volume dinaikkan (aslinya pelan). Total 149 sound effect. Masuk sounds3.js.
