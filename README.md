@@ -208,3 +208,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v59 — Angry Birds Victory dari YouTube (yoI8zWA8ySo)
 - 1 sound, volume dinaikkan (aslinya pelan). Total 149 sound effect. Masuk sounds3.js.
+
+## v60 — Angry Birds Red 1-9 dari YouTube (nBj3JjYrYgU)
+- 9 potongan per segmen hening, dinomori. Total 158 sound effect. Masuk sounds3.js.
