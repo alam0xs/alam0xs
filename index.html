@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sound Effect — Brain Rot Lab</title>
-<meta name="description" content="158 sound effect dan 1 karakter 3D untuk game dan video Brain Rot. Semua bisa di-play &amp; di-download langsung.">
+<meta name="description" content="160 sound effect dan 1 karakter 3D untuk game dan video Brain Rot. Semua bisa di-play &amp; di-download langsung.">
 <link rel="stylesheet" href="style.css?v=50">
 </head>
 <body>
 <header>
   <h1>Brain Rot Lab</h1>
-  <p id="subtitle">158 sound effect — diurutkan dari yang terpendek, semua bisa di-play &amp; di-download langsung.</p>
+  <p id="subtitle">160 sound effect — diurutkan dari yang terpendek, semua bisa di-play &amp; di-download langsung.</p>
   <nav class="tabs" aria-label="Kategori">
     <button type="button" class="tab active" id="tabBtnSound">Sound Effect</button>
     <button type="button" class="tab" id="tabBtn3d">3D Models</button>
@@ -762,6 +762,11 @@
         <button type="button" class="dl" id="dlAyHelp" aria-label="Download Ay Ay Ay Help Help">⬇</button>
       </article>
       <article class="item">
+        <button type="button" class="play" id="playEhsan" aria-label="Play Ehsan">▶</button>
+        <div class="meta"><h3>Ehsan</h3><p>6,9 detik • 109 KB</p></div>
+        <button type="button" class="dl" id="dlEhsan" aria-label="Download Ehsan">⬇</button>
+      </article>
+      <article class="item">
         <button type="button" class="play" id="playSpidermanMemeSong" aria-label="Play Spiderman Meme Song">▶</button>
         <div class="meta"><h3>Spiderman Meme Song</h3><p>7,6 detik • 120 KB</p></div>
         <button type="button" class="dl" id="dlSpidermanMemeSong" aria-label="Download Spiderman Meme Song">⬇</button>
@@ -780,6 +785,11 @@
         <button type="button" class="play" id="playHumph" aria-label="Play Humph">▶</button>
         <div class="meta"><h3>Humph</h3><p>9,6 detik • 198 KB</p></div>
         <button type="button" class="dl" id="dlHumph" aria-label="Download Humph">⬇</button>
+      </article>
+      <article class="item">
+        <button type="button" class="play" id="playKetawa" aria-label="Play Ketawa">▶</button>
+        <div class="meta"><h3>Ketawa</h3><p>9,9 detik • 156 KB</p></div>
+        <button type="button" class="dl" id="dlKetawa" aria-label="Download Ketawa">⬇</button>
       </article>
       <article class="item">
         <button type="button" class="play" id="playWhistle" aria-label="Play Do You Hear The Whistle">▶</button>
@@ -831,7 +841,7 @@
 </main>
 
 <footer>
-  <p>alam0xs • 158 sound effect + 1 karakter 3D</p>
+  <p>alam0xs • 160 sound effect + 1 karakter 3D</p>
 </footer>
 
 <script>
@@ -850,7 +860,7 @@
     btnSound.classList.toggle('active', sound);
     btn3d.classList.toggle('active', !sound);
     subtitle.textContent = sound
-      ? '158 sound effect — diurutkan dari yang terpendek, semua bisa di-play & di-download langsung.'
+      ? '160 sound effect — diurutkan dari yang terpendek, semua bisa di-play & di-download langsung.'
       : '1 model 3D — ketuk ▶ untuk melihat karakternya, ⬇ untuk download.';
   }
   btnSound.addEventListener('click', function () { showTab('sound'); });
@@ -896,6 +906,6 @@
 </script>
 <script src="script.js?v=57"></script>
 <script src="sounds2.js?v=57"></script>
-<script src="sounds3.js?v=60"></script>
+<script src="sounds3.js?v=61"></script>
 </body>
 </html>

@@ -211,3 +211,6 @@ Tombol ganti: **3D** / **Sound Effect** di atas.
 
 ## v60 — Angry Birds Red 1-9 dari YouTube (nBj3JjYrYgU)
 - 9 potongan per segmen hening, dinomori. Total 158 sound effect. Masuk sounds3.js.
+
+## v61 — Ehsan + Ketawa dari file kiriman Alam
+- 2 sound, volume dinaikkan (aslinya pelan). Total 160 sound effect. Masuk sounds3.js.
